@@ -1,0 +1,22 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.py[cod]
+
+# Local datasets and generated outputs
+data/
+runs/
+results/
+output/
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.zip
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
